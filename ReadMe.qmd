@@ -1,22 +1,20 @@
-**Efecto del uso de microorganismos en la composición de taninos de pastos forrajeros como parte de la dieta de caprinos en el bosque seco de la región Piura**
+# *Neptunia plena* – PGPM Analysis
 
-Sebastian Casas-Niño1*; Raul Ericson Castro Angulo1; Author 3x, Author 4x.
+This repository contains the data and statistical analysis associated with the study:
 
----
+**Effects of Plant Growth-Promoting Microorganisms on Establishment and Biomass Production of *Neptunia plena* in the Peruvian Tropical Dry Forest**
 
-## Manuscript
+The study evaluates the effects of four plant growth-promoting microorganisms on *N. plena* during three experimental stages:
 
-> https://docs.google.com/document/d/10DQqRuRRbRLmPHBiIrZT7REnbZW9KJTuSdz6Aty9MPE/edit?tab=t.0
+1. **Laboratory:** seed germination.
+2. **Nursery:** plant establishment and growth.
+3. **Field:** plant growth, biomass production, and forage composition.
 
-## Database
+All data processing, statistical analyses, and visualizations are performed using a single **Quarto** document (`analysis.qmd`).
 
-> hhttps://docs.google.com/spreadsheets/d/1yDn5XN-nNRvJem_jwQJ3l1cK2x3xC2tCbvZ0N_E1FtI/edit?gid=1789148366#gid=1789148366
+## Repository structure
 
----
-
-⇒ *SciHub*: research pipeline repository
-
-project-root/
+```text
   ├── analysis.qmd          # Script with data analysis
   ├── article.qmd           # Script for formatting the article
   ├── article.zip           # Zipped file in Markdown from Articul8
@@ -35,5 +33,8 @@ project-root/
                                 # Manuscript link (Google Docs)
                                 # Database link (Google Sheets)
                                 # Presentation link (Google Slides)
+```
 
----
+## Reproducibility
+
+The Quarto document contains the complete analytical workflow used to generate the results, tables, and figures reported in the manuscript.

@@ -1,0 +1,65 @@
+---
+title: "SciHub"
+format:
+  html:
+    toc: true
+    toc-expand: true
+    toc-depth: 4
+    toc-location: left
+    number-sections: true
+    self-contained: true
+    code-fold: false
+editor_options: 
+  chunk_output_type: console
+execute: 
+  warning: false
+  message: false
+  echo: true
+---
+
+# Information
+
+**Effects of Plant Growth-Promoting Microorganisms on Establishment and Biomass Production of *Neptunia plena* in the Peruvian Tropical Dry Forest**
+
+Sebastian Casas-Niño1*; Raúl Ericson Castro Angulo1; Elías Muñóz-Rabanal1, Fabián Valladolid1, Max Ramirez Rojas1, Flavio Lozano-Isla2.
+
+---
+
+# Manuscript
+
+> https://docs.google.com/document/d/10DQqRuRRbRLmPHBiIrZT7REnbZW9KJTuSdz6Aty9MPE/edit?tab=t.0
+
+# Database
+
+> https://docs.google.com/spreadsheets/d/1yDn5XN-nNRvJem_jwQJ3l1cK2x3xC2tCbvZ0N_E1FtI/edit?gid=0#gid=0
+
+# Presentation
+
+> Google Slides link
+
+---
+
+# *SciHub*: research pipeline repository
+
+```{}
+project-root/
+  ├── analysis.qmd          # Script with data analysis
+  ├── article.qmd           # Script for formatting the article
+  ├── article.zip           # Zipped file in Markdown from Articul8
+  ├── design/               # Experimental design and setup
+  │   ├── design                # Information of experimental setup and planning
+  │   └── labels.pdf            # Labels script from experiments
+  ├── files/                # Supporting files for the project
+  │   ├── images/               # Raw and processed images
+  │   ├── zotero/               # Zotero library (.rds)
+  │   └── template.docx         # Journal article template  
+  ├── manuscript/           # Core outputs of the article
+  │   ├── Figures               # Figures for the manuscript (.jpg & .eps)
+  │   ├── ESM                   # Electronic Supplementary Material (ESM)
+  │   └── draft.docx            # Manuscript text versions
+  └── README.qmd            # Article title with authors:
+                                # Manuscript link (Google Docs)
+                                # Database link (Google Sheets)
+                                # Presentation link (Google Slides)
+```
+
